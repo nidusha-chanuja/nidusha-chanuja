@@ -109,7 +109,7 @@ An engineering innovation concept focused on improving vehicle security through 
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/PERSONAL_WEBSITE-0D1117?style=for-the-badge&logo=googlechrome&logoColor=39D353)](https://noveragroup.lk)
+[![Website](https://img.shields.io/badge/PERSONAL_WEBSITE-0D1117?style=for-the-badge&logo=googlechrome&logoColor=39D353)](https://www.nidushachanuja.chatgpt.site)
 
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-0D1117?style=for-the-badge&logo=instagram&logoColor=39D353)](https://www.instagram.com/nidusha_chanuja/)
 
