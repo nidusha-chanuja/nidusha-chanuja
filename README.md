@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+workspace.;Building+ideas+into+real+solutions.;Technology+%7C+Innovation+%7C+Entrepreneurship.;Founder+of+NOVERA+GROUP." alt="Typing SVG"/>
 
-[![Website](https://img.shields.io/badge/WEBSITE-VISIT-0D1117?style=for-the-badge&logo=googlechrome&logoColor=39D353)](www.nidushachanuja.chatgpt.site)
+[![Website](https://img.shields.io/badge/WEBSITE-VISIT-0D1117?style=for-the-badge&logo=googlechrome&logoColor=39D353)]([www.nidushachanuja.chatgpt.site](https://www.nidushachanuja.chatgpt.site))
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-FOLLOW-0D1117?style=for-the-badge&logo=instagram&logoColor=39D353)](https://www.instagram.com/nidusha_chanuja/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353)](https://www.linkedin.com/in/nidusha-chanuja/)
 [![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-0D1117?style=for-the-badge&logo=github&logoColor=39D353)](https://github.com/nidusha-chanuja)
